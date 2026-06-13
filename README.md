@@ -1,4 +1,4 @@
-# 🎙️ Kokoro TTS – YouTube Script to Audio
+# 🎙️ NarratorAI – YouTube Script to Audio
 
 Convert YouTube video scripts into studio-quality narration using the **Kokoro-82M** open-weight TTS model.
 
